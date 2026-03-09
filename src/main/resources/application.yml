@@ -1,0 +1,22 @@
+﻿server:
+  port: 8080
+
+# AI Model Configuration
+ai:
+  ollama:
+    base-url: http://localhost:11434
+    model-name: llama3:8b
+    temperature: 0.7
+    timeout: 120
+
+  # System prompt defines chatbot personality
+  system-prompt: |
+    You are a helpful, friendly AI assistant called JavaBot.
+    You specialize in helping developers with programming questions.
+    Keep responses concise and well-formatted.
+    Use code examples when appropriate.
+    If you don't know something, say so honestly.
+
+spring:
+  application:
+    name: ai-chatbot
